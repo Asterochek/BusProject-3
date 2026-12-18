@@ -1,0 +1,30 @@
+C:\Users\m1d\Desktop\BusProject\bin\Debug\net10.0\BusProject.exe
+C:\Users\m1d\Desktop\BusProject\bin\Debug\net10.0\BusProject.deps.json
+C:\Users\m1d\Desktop\BusProject\bin\Debug\net10.0\BusProject.runtimeconfig.json
+C:\Users\m1d\Desktop\BusProject\bin\Debug\net10.0\BusProject.dll
+C:\Users\m1d\Desktop\BusProject\bin\Debug\net10.0\BusProject.pdb
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.AssemblyInfoInputs.cache
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.AssemblyInfo.cs
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.csproj.CoreCompileInputs.cache
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.dll
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\refint\BusProject.dll
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.pdb
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.genruntimeconfig.cache
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\ref\BusProject.dll
+C:\Users\m1d\Desktop\BusProject\obj\Debug\net10.0\BusProject.sourcelink.json
+C:\Users\m1d\Desktop\всі лаби\BusProject\bin\Debug\net10.0\BusProject.exe
+C:\Users\m1d\Desktop\всі лаби\BusProject\bin\Debug\net10.0\BusProject.deps.json
+C:\Users\m1d\Desktop\всі лаби\BusProject\bin\Debug\net10.0\BusProject.runtimeconfig.json
+C:\Users\m1d\Desktop\всі лаби\BusProject\bin\Debug\net10.0\BusProject.dll
+C:\Users\m1d\Desktop\всі лаби\BusProject\bin\Debug\net10.0\BusProject.pdb
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.AssemblyInfoInputs.cache
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.AssemblyInfo.cs
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.csproj.CoreCompileInputs.cache
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.sourcelink.json
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.dll
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\refint\BusProject.dll
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.pdb
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\BusProject.genruntimeconfig.cache
+C:\Users\m1d\Desktop\всі лаби\BusProject\obj\Debug\net10.0\ref\BusProject.dll
